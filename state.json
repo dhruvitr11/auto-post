@@ -14,9 +14,11 @@
     "2027-01-01T23:43:56.887480-05:00"
   ],
   "done": [
-    0
+    0,
+    1
   ],
   "used_topics": [
-    "California Supreme Court rejects Newsom\u2019s plans to empty death row"
+    "California Supreme Court rejects Newsom\u2019s plans to empty death row",
+    "US, Israel launch airstrikes against Iran in major escalation of conflict"
   ]
 }
